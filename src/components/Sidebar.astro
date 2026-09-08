@@ -115,6 +115,20 @@ const { selectedItem } = Astro.props;
         />
         <div>Media Diet</div>
       </a>
+      <a
+        href="/blog"
+        class={`nav-link-container w-inline-block ${
+          selectedItem === 'blog' ? 'w--current' : ''
+        }`}
+      >
+        <img
+          src="/assets/notes.svg"
+          loading="eager"
+          alt=""
+          class="nav-link-image"
+        />
+        <div>Blog</div>
+      </a>
  
       
     </nav>
