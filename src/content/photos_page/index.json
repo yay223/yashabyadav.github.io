@@ -1,6 +1,23 @@
 [
   {
     "type": "carousel",
+    "caption": "PSE/MARPG Symposium - Lehigh University, Oct 2026",
+    "files": [
+      { "file": "PSE_MARPG_oct_2026/me_with_my_poster.jpg", "alt": "Me with my poster on branched actin networks at the PSE/MARPG Symposium" },
+      { "file": "PSE_MARPG_oct_2026/certificate_of_participation.jpg", "alt": "PSE/MARPG Symposium certificate of participation" }
+    ]
+  },
+  {
+    "type": "carousel",
+    "caption": "Hacktive Matter Hackathon - UC Santa Barbara, Jul 2026",
+    "files": [
+      { "file": "hackathon_UCSB_jul_2026/day1_me_giving_spark_talk.jpg", "alt": "Day 1: me giving a spark talk" },
+      { "file": "hackathon_UCSB_jul_2026/day2_our_hackathon_team_working_on_our_project.jpg", "alt": "Day 2: our hackathon team working on our project" },
+      { "file": "hackathon_UCSB_jul_2026/day3_presenting_our_groups_final_results_and_deliverables.jpg", "alt": "Day 3: presenting our group's final results and deliverables" }
+    ]
+  },
+  {
+    "type": "carousel",
     "caption": "Biophysical Society Annual Meeting - San Francisco, Feb 2026",
     "files": [
       { "file": "BPS_feb_2026/me_with_my_poster.jpg", "alt": "Me with my poster at BPS 2026" },
